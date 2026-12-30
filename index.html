@@ -1109,6 +1109,18 @@
     .hero-inner { padding: 40px 24px; }
     .author-inner { flex-direction: column; }
     .author-photo { flex: 0 0 auto; width: 180px; }
+
+    /* En móvil la altura fija recortaba los lados de la imagen y el
+       texto quedaba pegado a los bordes. Dejamos que la altura siga
+       la proporción de la imagen para que entre más ancha. */
+    .hero {
+      height: auto;
+      max-height: none;
+      min-height: 0;
+      aspect-ratio: 1080 / 1920;
+    }
+
+    .hero-bg { background-size: contain; background-position: center; }
   }
 </style>
 <!-- Utmify UTMs -->
