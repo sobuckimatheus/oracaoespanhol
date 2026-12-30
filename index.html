@@ -8,6 +8,10 @@
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+  /* Los atributos width/height del HTML existen para reservar espacio.
+     Esta regla evita que fijen el alto real de la imagen. */
+  img { max-width: 100%; }
+
   :root {
     --gold: #c9a14a;
     --gold-light: #e8c97a;
@@ -239,6 +243,7 @@
 
   .carousel-track img {
     width: 100%;
+    height: auto;
     display: block;
     border-radius: 16px;
   }
@@ -414,6 +419,7 @@
 
   .receive-card-box img {
     width: 100%;
+    height: auto;
     display: block;
   }
 
@@ -503,6 +509,7 @@
 
   .receive-card-imgs img {
     width: 100%;
+    height: auto;
     display: block;
     object-fit: cover;
   }
@@ -1086,7 +1093,7 @@
     box-shadow: 0 8px 32px rgba(0,0,0,.12);
   }
 
-  .author-photo img { width: 100%; display: block; }
+  .author-photo img { width: 100%; height: auto; display: block; }
 
   .author-info { flex: 1; }
 
